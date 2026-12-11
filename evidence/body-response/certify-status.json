@@ -1,0 +1,30 @@
+{
+  "observedAt": "2026-12-11T07:52:49.784Z",
+  "chainId": 61999,
+  "rpc": "https://studio.genlayer.com/api",
+  "hash": "0xfc2dda1b365291597dcfb7595f8dc35ab1a55ef905e382a97f5d286a2de83af8",
+  "recipient": "0x3D8FC392f71954B2D0cfFD633C975C17a455Da7e",
+  "status": "FINALIZED",
+  "executionResult": "FINISHED_WITH_RETURN",
+  "votes": {
+    "0x22Eda431B7fBC1216baE3b077a78c973a8719c58": "idle",
+    "0x5e880d85a70De78dDEf86236d57c42e73F560615": "idle",
+    "0x62718FbDf0509A398aA525C152D60c1F7A9d33D3": "agree",
+    "0x725Ab89db6A9DD886Ba71Bc5E63a01070C325bE3": "agree",
+    "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "agree"
+  },
+  "lifecycle": {
+    "storedStatus": "Finalized",
+    "storedStatusCode": 7,
+    "projectedStatus": "Finalized",
+    "projectedStatusCode": 7,
+    "resolutionAction": "NoOp",
+    "resolutionActionCode": 0,
+    "resolutionSource": "Unspecified",
+    "resolutionSourceCode": 0,
+    "decisionId": null,
+    "decisionActive": false,
+    "evaluatedAt": 1796975569
+  },
+  "finalizedReadback": "{\"rows\":[[\"with stroke through bottom members\",\"\"]],\"sequence\":\"228A FE00\",\"source_sha256\":\"f55100b2fb11d3d75a37b8c1ab752192dbd1c4b12328c5ec6b38e3807c0ca597\",\"status\":\"LISTED\",\"unicode\":\"17.0.0\"}"
+}
