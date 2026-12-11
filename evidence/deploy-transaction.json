@@ -1,0 +1,30 @@
+{
+  "sender": "0x97657ba997c51D98DbcE03a0dD6c47AC0e456cB9",
+  "evmHash": "0xb4bfd66dcea6807b82eb183f3e78774a48f0fbd5ede8d029ee2a8e38c835fffd",
+  "fees": {
+    "distribution": {
+      "leaderTimeunitsAllocation": "100",
+      "validatorTimeunitsAllocation": "200",
+      "appealRounds": "0",
+      "executionBudgetPerRound": "25000000000000000",
+      "executionConsumed": "0",
+      "totalMessageFees": "0",
+      "rotations": [
+        "0"
+      ],
+      "maxPriceGenPerTimeUnit": "2",
+      "storageFeeMaxGasPrice": "300000000",
+      "receiptFeeMaxGasPrice": "300000000"
+    },
+    "feeValue": "25000000000002588",
+    "policy": {
+      "enabled": true,
+      "genPerTimeUnit": "1",
+      "storageUnitPrice": "250000000",
+      "receiptGasPrice": "250000000",
+      "executionBudgetFloor": "78852000000000",
+      "timeUnitOverlayBps": "1500"
+    }
+  },
+  "hash": "0xb4bfd66dcea6807b82eb183f3e78774a48f0fbd5ede8d029ee2a8e38c835fffd"
+}
