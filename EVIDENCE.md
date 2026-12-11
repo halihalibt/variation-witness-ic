@@ -11,4 +11,6 @@ The earlier legacy envelope was rejected with `FeesDistributionMissing` before c
 
 ## Certification transaction
 
-The [U+228A U+FE00 certification transaction](https://explorer-studio.genlayer.com/transactions/0x7fa0abad7cb090fc1059d223eefde48e622607c3ecd86a0c823b9098bf4e7942) was queued for activation at the timestamp in the [RPC observation](evidence/certify-status.json). The observation contains no validator votes or state readback.
+The [U+228A U+FE00 certification](https://explorer-studio.genlayer.com/transactions/0x7fa0abad7cb090fc1059d223eefde48e622607c3ecd86a0c823b9098bf4e7942) reached `FINALIZED / FINISHED_WITH_ERROR`. The [receipt](evidence/certify-receipt.json) shows that the deployed runtime's web response lacks the `status_code` attribute. The [finalized-state observation](evidence/certify-status.json) records an empty result.
+
+The [deployed source revision](https://github.com/halihalibt/variation-witness-ic/blob/e3e946cddfdf5fccca9e4d8fb0c8c31f2fc83aa2/contracts/variation_witness.py) remains reproducible. The current source reads the response body directly and requires the pinned SHA-256 before considering either membership or absence. The body-only host fixture and official Unicode snapshot pass locally. The corrected source requires a new deployment for live verification.

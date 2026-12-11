@@ -74,8 +74,6 @@ class VariationWitness(gl.Contract):
 
         def observe():
             response = gl.nondet.web.get(SOURCE)
-            if response.status_code != 200:
-                raise ValueError("SOURCE_HTTP")
             return inspect(response.body, target)
 
         def validator(result):

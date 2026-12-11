@@ -1,8 +1,10 @@
 # Variation Witness
 
-[Stable Studionet contract](https://explorer-studio.genlayer.com/address/0xC57948EF76F3fb5D3bcddF17395d2BfDD7C936Cb) · [Verification](EVIDENCE.md)
+[Initial Studionet deployment](https://explorer-studio.genlayer.com/address/0xC57948EF76F3fb5D3bcddF17395d2BfDD7C936Cb) · [Verification](EVIDENCE.md)
 
 Variation Witness attests whether a base scalar and variation selector are listed in Unicode 17.0.0's standardized variation table. Font tools, text renderers and catalog pipelines can read a shared, version-specific record that includes any Unicode descriptions and positional conditions.
+
+The initial deployment has a web-response compatibility issue. The corrected source passes local fixtures and awaits live verification.
 
 ## Query a sequence
 

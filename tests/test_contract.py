@@ -37,7 +37,7 @@ class WitnessTests(unittest.TestCase):
 
     def host(self, validator_body):
         bodies = iter([self.body, validator_body])
-        self.web.get = lambda _: SimpleNamespace(status_code=200, body=next(bodies))
+        self.web.get = lambda _: SimpleNamespace(body=next(bodies))
 
         def run(lead, check):
             result = lead()

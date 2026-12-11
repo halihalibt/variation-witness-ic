@@ -1,25 +1,30 @@
 {
-  "observedAt": "2026-12-11T07:12:42.478Z",
+  "observedAt": "2026-12-11T07:22:05.358Z",
   "chainId": 61999,
   "rpc": "https://studio.genlayer.com/api",
-  "sdk": "genlayer-js@2.2.0",
-  "sourceSha256": "bc993778acddd73b99cf25fb02bde3a2edc0f4a8f0e0b66c8d1488bd585073b1",
   "hash": "0x7fa0abad7cb090fc1059d223eefde48e622607c3ecd86a0c823b9098bf4e7942",
   "recipient": "0xC57948EF76F3fb5D3bcddF17395d2BfDD7C936Cb",
-  "status": "PENDING",
-  "executionResult": "NOT_VOTED",
-  "votes": null,
+  "status": "FINALIZED",
+  "executionResult": "FINISHED_WITH_ERROR",
+  "votes": {
+    "0x240d2d7c8DF220110c26cfFFC532479319Cca0dC": "idle",
+    "0x6fe9DE3d0adc76D6416A13CD8107aaE49A3CF98F": "disagree",
+    "0x88E148Da14d45c5a5DD2DB25E776eBCBCe0Df539": "idle",
+    "0xBE58b43DF1d991e054F743Cc5571dD7029F3B888": "disagree",
+    "0xE74a9088aD4d6dBf3C8cABcC0B91072d2a8c8afa": "disagree"
+  },
   "lifecycle": {
-    "storedStatus": "Pending",
-    "storedStatusCode": 1,
-    "projectedStatus": "Pending",
-    "projectedStatusCode": 1,
+    "storedStatus": "Finalized",
+    "storedStatusCode": 7,
+    "projectedStatus": "Finalized",
+    "projectedStatusCode": 7,
     "resolutionAction": "NoOp",
     "resolutionActionCode": 0,
     "resolutionSource": "Unspecified",
     "resolutionSourceCode": 0,
     "decisionId": null,
     "decisionActive": false,
-    "evaluatedAt": 1796973162
-  }
+    "evaluatedAt": 1796973724
+  },
+  "finalizedReadback": ""
 }
